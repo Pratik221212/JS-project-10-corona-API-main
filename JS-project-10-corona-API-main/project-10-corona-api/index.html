@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Global COVID Dashboard</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Global COVID-19 Status</h1>
+    <button id="refresh" class="btn-refresh">⟳ Refresh</button>
+  </header>
+
+  <div id="loading" class="loading hidden">Updating latest data...</div>
+  <div id="error-msg" class="error hidden"></div>
+
+  <section id="stats-container" class="stats hidden">
+    <div class="stat-card cases">
+      <span class="stat-label">Total Cases</span>
+      <p id="total-cases" class="stat-value">—</p>
+      <span id="today-cases" class="today-change"></span>
+    </div>
+
+    <div class="stat-card recovered">
+      <span class="stat-label">Recovered</span>
+      <p id="total-recovered" class="stat-value">—</p>
+      <span id="today-recovered" class="today-change"></span>
+    </div>
+
+    <div class="stat-card deaths">
+      <span class="stat-label">Deaths</span>
+      <p id="total-deaths" class="stat-value">—</p>
+      <span id="today-deaths" class="today-change"></span>
+    </div>
+  </section>
+
+  <footer>
+    <p>Data from disease.sh • Real-time public health API</p>
+  </footer>
+
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
